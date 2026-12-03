@@ -17,8 +17,11 @@ fi
 
 nice -n 10 "$BTA" reveal
 nice -n 10 "$BTA" score
+.venv/bin/python scripts/make_figures.py
+.venv/bin/python scripts/readme_stats.py
+.venv/bin/python scripts/build_site.py
 "$BTA" verify
-git add ledger data reports
+git add ledger data reports docs/img README.md site/data site/img
 if [[ -n "$(git status --porcelain)" ]]; then
   git commit -q -m "Reveal and grade at $stamp"
   git push -q origin HEAD:main

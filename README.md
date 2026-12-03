@@ -19,10 +19,12 @@ A public ledger of forecasts for Hyperliquid perpetuals, and a fixed script that
 
 It is the proof layer for the rest of my perps research: [Herd of Top Traders](https://github.com/PrafullJ0shi/herd-of-top-traders), the [sentiment meter](https://github.com/PrafullJ0shi/perps-sentiment-meter), Crowd Crack and Copy-Lag Lab (the last two are being built and have no calls yet). It places no orders, holds no keys and reads only public data. **No forecaster here has shown an edge.** Nothing here is advice.
 
+**Live page:** https://prafullj0shi.github.io/blind-test-arena/
+
 ## Where it stands
 
 <!--STATS-->
-Ledger: 1155 calls. Blind 9, historical 1146, late 0. Graded 976, horizon not reached 179, forfeit 0.
+Ledger: 1155 calls. Blind 9, historical 1146, late 0. Graded 1005, horizon not reached 149, waiting for candle data 1, forfeit 0.
 
 Blind calls that have reached their horizon: 0. No blind verdict is possible until a cell has 30 independent calls.
 
@@ -30,8 +32,8 @@ Historical cells with at least 30 independent calls (the only ones a test can be
 
 | Forecaster (historical) | Horizon | Calls | Independent | Hit rate | Mean net | p binomial | p permutation | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| herd:fresh_entry | 1h | 334 | 96 | 47% | -0.05% | 0.082 | 0.619 | not distinguishable from chance |
-| herd:fresh_entry | 4h | 294 | 35 | 50% | +0.08% | 0.311 | 0.470 | not distinguishable from chance |
+| herd:fresh_entry | 1h | 335 | 96 | 47% | -0.05% | 0.082 | 0.619 | not distinguishable from chance |
+| herd:fresh_entry | 4h | 318 | 37 | 49% | +0.04% | 0.188 | 0.226 | not distinguishable from chance |
 <!--/STATS-->
 
 The historical rows are Herd's older logged signals, imported after their outcomes existed. They are there to show that the grading works on real signals, not to prove anything. The blind calls are the ones that count, and they are still waiting for their horizons.
@@ -80,6 +82,7 @@ pytest -q                 # 15 tests
 bta verify                # re-check every hash, the chain and the append-only rule
 bta check-scores          # re-grade every graded call offline from data/candles/ and compare
 bta score --offline       # rebuild reports/ from the cached candles, no network
+python scripts/make_figures.py && python scripts/readme_stats.py && python scripts/build_site.py
 ```
 
 To run the arena yourself (needs network, public endpoints only):
@@ -115,6 +118,7 @@ Write calls in the [call format](docs/CALL_FORMAT.md) into `inbox/<forecaster>/`
 | `data/candles/` | The public Hyperliquid candles every grade was computed from. |
 | `reports/` | `leaderboard.json`, `LEADERBOARD.md`, `calls.md`. Written by `bta score`. |
 | `src/bta/` | `core` (hash, ledger), `score`, `stats`, `verify`, `adapters/`. |
+| `site/` | The static page, served at [prafullj0shi.github.io/blind-test-arena](https://prafullj0shi.github.io/blind-test-arena/). |
 | `DESIGN.md`, `PREREGISTRATION.md` | The look and the rules, both written before the results. |
 | `docs/hand/` | Handwritten margin notes, made with [Ductus](https://github.com/PrafullJ0shi/ductus). Only the finished images are here. |
 

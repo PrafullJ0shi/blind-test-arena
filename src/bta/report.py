@@ -40,7 +40,20 @@ def write(lb: dict) -> None:
           f"Calls on the ledger: {sum(lb['counts'].values())}. Graded {sc['graded']}, horizon not reached yet {sc['open'] + sc['locked']}, waiting for candle data {sc['pending']}, forfeit {sc['forfeit']}.", "",
           "## Blind calls", "",
           "Locked before the outcome existed. This is the table that counts.", ""]
-    md += table(blind) if blind else ["No blind call has reached its horizon yet. Locked calls are listed in `calls.md`."]
+    graded_blind = [r for r in blind if r["n"] > 0]
+    waiting = [r for r in blind if (r.get("locked") or 0) + (r.get("open") or 0) + (r.get("pending") or 0)]
+    if graded_blind:
+        md += table(graded_blind)
+    else:
+        md += ["No blind call has reached its horizon yet. Locked calls are listed in `calls.md`."]
+    if waiting and not graded_blind:
+        bits = []
+        for r in waiting:
+            w = (r.get("locked") or 0) + (r.get("open") or 0)
+            if w:
+                bits.append(f"{r['forecaster']} {r['horizon']} ({w} locked)")
+        if bits:
+            md += ["", "Locked and still inside their horizon: " + "; ".join(bits) + ". Coin and direction stay hidden until reveal."]
     md += ["", f"Multiple testing: {lb['m_blind_cells_tested']} blind cell(s) have 30 independent calls, so the p threshold is {lb['alpha_blind']:.4f}.", ""]
     if late:
         md += ["## Late calls", "", "Committed after the lock window. Shown for completeness, not counted as blind.", ""] + table(late) + [""]

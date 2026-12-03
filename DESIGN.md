@@ -52,6 +52,10 @@ An 8 px base. Allowed steps: 4, 8, 16, 24, 40, 64. Hairlines are 1 px (figures u
 - Dot plots show each cell as a dot with its interval and the n written next to it. A cell with too few calls is drawn hollow.
 - A figure about historical calls says "historical, not blind" in its caption. Blind and historical results are never in the same plot.
 
+## Page (static site)
+
+One column. Order: the counts (blind, historical, graded); the blind table, or a note that no blind call has reached its horizon; the historical table and the two charts that go with it; how the lock works; caveats. The page reads `data/leaderboard.json` in the browser. Dark mode follows the system setting. Coin and direction of a locked call are not shown.
+
 ## Wording
 
 Plain sentences. No em dashes. No claim of an edge. A forecaster is "not distinguishable from chance" until the preregistered rule says otherwise, and nothing here is advice.

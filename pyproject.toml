@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blind-test-arena"
+version = "0.1.0"
+description = "A public, hash-locked forecast ledger for perpetual futures forecasters"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Prafull Joshi" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+figures = ["pillow"]
+
+[project.scripts]
+bta = "bta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

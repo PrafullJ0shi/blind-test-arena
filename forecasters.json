@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "horizons": ["1h", "4h", "24h"],
+  "coins": ["SOL", "HYPE"],
+  "forecasters": {
+    "herd": {
+      "adapter": "herd",
+      "rule": "Herd meter at +30 or above goes long, at -30 or below goes short",
+      "threshold": 30,
+      "max_source_age_s": 4500,
+      "enabled": true
+    },
+    "sentiment-meter": {
+      "adapter": "sentiment",
+      "rule": "sentiment meter at +30 or above goes long, at -30 or below goes short",
+      "threshold": 30,
+      "max_source_age_s": 5400,
+      "enabled": true
+    },
+    "sentiment-meter-lean": {
+      "adapter": "sentiment",
+      "rule": "sentiment meter at +10 or above goes long, at -10 or below goes short",
+      "threshold": 10,
+      "max_source_age_s": 5400,
+      "enabled": true
+    },
+    "crowd-crack": {
+      "adapter": "external",
+      "rule": "calls arrive as JSON files in inbox/crowd-crack/ in the call format of docs/CALL_FORMAT.md",
+      "inbox": "inbox/crowd-crack",
+      "enabled": true
+    },
+    "copy-lag-lab": {
+      "adapter": "external",
+      "rule": "calls arrive as JSON files in inbox/copy-lag-lab/ in the call format of docs/CALL_FORMAT.md",
+      "inbox": "inbox/copy-lag-lab",
+      "enabled": true
+    }
+  }
+}

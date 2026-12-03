@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind Test Arena</title>
+<meta name="description" content="A public, hash-locked forecast ledger. Calls are locked before the outcome exists and graded after fees. No verdict yet.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="small"><span class="tag">No verdict yet</span> Read-only. Public data only. Not advice.</p>
+<h1>Blind Test Arena</h1>
+<p class="lead">A forecast is hashed and pushed before the outcome exists, then graded at 1 hour, 4 hours and 24 hours after fees. Losses stay on the page.</p>
+
+<dl class="counts">
+  <div><dt>Blind</dt><dd class="focal" id="n-blind">-</dd></div>
+  <div><dt>Historical</dt><dd id="n-hist">-</dd></div>
+  <div><dt>Graded</dt><dd id="n-graded">-</dd></div>
+</dl>
+<p class="small" id="asof">Loading data/leaderboard.json</p>
+
+<h2>Blind calls</h2>
+<p>Locked before the outcome existed. This is the table that counts. Coin and direction stay hidden until the horizon ends.</p>
+<div class="wide" id="blind-table"></div>
+<p class="small" id="blind-note"></p>
+
+<h2>Historical calls, not blind</h2>
+<p>Herd's older logged signals, imported after their outcomes existed. They show how the grading behaves on real signals. They do not count toward any verdict.</p>
+<div class="wide" id="hist-table"></div>
+
+<figure class="wide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/dots-dark.svg">
+  <img alt="Hit rate and 95 percent interval for each historical forecaster and horizon. Every interval crosses 50 percent or rests on too few independent calls." src="img/dots-light.svg">
+</picture>
+<figcaption>Wilson 95% interval. A filled dot has 30 or more independent calls, the minimum for a test. Source: reports/leaderboard.json, scoring v1, 13 bps costs. Historical, not blind.</figcaption>
+</figure>
+
+<figure class="wide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/strip-dark.svg">
+  <img alt="One dot per historical call showing net return at 4 hours, with the mean marked." src="img/strip-light.svg">
+</picture>
+<figcaption>One dot per call at the 4 hour horizon, net of 13 bps. The accent bar is the mean. Historical, not blind.</figcaption>
+</figure>
+
+<h2>How the lock works</h2>
+<figure class="wide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/architecture-dark.svg">
+  <img alt="Forecaster, adapter, lock, reveal, score and leaderboard in a row, with a verifier reading the lock and the reveal." src="img/architecture-light.svg">
+</picture>
+</figure>
+<p>The hash goes up first. The full call is revealed after the horizon, the hash is re-checked, and the call is graded on public Hyperliquid candles. A call that is never revealed is forfeit (a miss at -1 R). The rules were written before any call was graded, in the <a href="https://github.com/PrafullJ0shi/blind-test-arena/blob/main/PREREGISTRATION.md">preregistration</a>.</p>
+
+<h2>Caveats</h2>
+<ul>
+<li>No forecaster here has shown an edge. A cell needs 30 independent blind calls before a test can even be run, and a second block of 30 to pass.</li>
+<li>The historical rows were imported after the outcomes existed. They are a check that the grading works, not a result.</li>
+<li>Costs are a flat 13 bps round trip, not measured fills. Funding is ignored.</li>
+<li>Calls an hour apart on SOL and HYPE share one market. The independent count removes overlaps in time per coin, not the link between coins.</li>
+<li>Nothing here is trading advice.</li>
+</ul>
+<p class="small">Code, ledger and every call: <a href="https://github.com/PrafullJ0shi/blind-test-arena">github.com/PrafullJ0shi/blind-test-arena</a>. Sister projects: <a href="https://github.com/PrafullJ0shi/herd-of-top-traders">Herd of Top Traders</a>, <a href="https://github.com/PrafullJ0shi/perps-sentiment-meter">sentiment meter</a>.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -109,6 +109,24 @@ def cmd_verify(a):
     return 1 if errors else 0
 
 
+def cmd_check_scores(a):
+    """Re-grade every call that the committed leaderboard.json shows as graded, from the candle cache only."""
+    lb = json.loads((ROOT / "reports" / "leaderboard.json").read_text())
+    reveals = {r["hash"]: r["call"] for r in read_jsonl(REVEALS)}
+    bad = 0
+    n = 0
+    for c in lb["calls"]:
+        if c["status"] != "graded":
+            continue
+        n += 1
+        g = score.grade_call(reveals[c["hash"]], offline=True)
+        if g["status"] != "graded" or abs(g["net"] - c["net"]) > 1e-12 or g["exit_px"] != c["exit_px"] or g["entry_px"] != c["entry_px"]:
+            bad += 1
+            print("MISMATCH", c["hash"][:12], c["forecaster"], c["horizon"])
+    print(f"re-graded {n} call(s) offline: " + ("all match" if not bad else f"{bad} mismatch(es)"))
+    return 1 if bad else 0
+
+
 def cmd_seed(a):
     calls = seed.herd_calls()
     lines = commit_calls(calls, "historical")
@@ -140,6 +158,7 @@ def main(argv=None) -> int:
     v = sub.add_parser("verify", help="re-check every hash, the chain and the append-only rule")
     v.add_argument("--no-git", action="store_true")
     v.set_defaults(f=cmd_verify)
+    sub.add_parser("check-scores", help="re-grade the committed leaderboard offline and compare").set_defaults(f=cmd_check_scores)
     sub.add_parser("seed-herd", help="import Herd's older signals as historical calls").set_defaults(f=cmd_seed)
     c = sub.add_parser("cycle", help="collect, lock, reveal due calls, score")
     c.add_argument("--no-git", action="store_true")

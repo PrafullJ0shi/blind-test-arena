@@ -168,3 +168,11 @@ def test_seed_marks_everything_historical(arena, tmp_path, monkeypatch):
     lines = core.commit_calls(calls, "historical")
     assert all(l["mode"] == "historical" for l in lines)
     assert len(core.read_jsonl(core.REVEALS)) == 3
+
+
+def test_open_call_is_not_graded_before_horizon(arena):
+    from bta import core, score
+    start = int(NOW.timestamp() * 1000)
+    fake_candles(arena, "SOL", start, 200, lambda i: 100.0)
+    assert score.grade_call(mk(core), offline=True, now=NOW + timedelta(minutes=30))["status"] == "open"
+    assert score.grade_call(mk(core), offline=True, now=NOW + timedelta(minutes=61))["status"] == "graded"

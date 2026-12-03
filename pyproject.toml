@@ -14,7 +14,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest"]
-figures = ["pillow"]
+figures = ["pillow", "numpy"]
 
 [project.scripts]
 bta = "bta.cli:main"

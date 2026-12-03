@@ -1,0 +1,26 @@
+# To switch this on, copy it to .github/workflows/verify.yml (pushing a workflow file needs a token with the workflow scope).
+# Re-checks the ledger from a clean clone: every hash, the chain, the append-only rule against git
+# history, the tests, and that the committed grades reproduce from the committed candle cache.
+# It reads the repo only. Calls are locked and revealed on the author's machine (scripts/run_cycle.sh).
+name: verify
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 */6 * * *"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - run: bta verify
+      - run: bta check-scores

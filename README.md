@@ -24,16 +24,16 @@ It is the proof layer for the rest of my perps research: [Herd of Top Traders](h
 ## Where it stands
 
 <!--STATS-->
-Ledger: 1155 calls. Blind 9, historical 1146, late 0. Graded 1005, horizon not reached 149, waiting for candle data 1, forfeit 0.
+Ledger: 1155 calls. Blind 9, historical 1146, late 0. Graded 1060, horizon not reached 95, waiting for candle data 0, forfeit 0.
 
-Blind calls that have reached their horizon: 0. No blind verdict is possible until a cell has 30 independent calls.
+Blind calls that have reached their horizon: 6. No blind verdict is possible until a cell has 30 independent calls.
 
 Historical cells with at least 30 independent calls (the only ones a test can be run on):
 
 | Forecaster (historical) | Horizon | Calls | Independent | Hit rate | Mean net | p binomial | p permutation | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | herd:fresh_entry | 1h | 335 | 96 | 47% | -0.05% | 0.082 | 0.619 | not distinguishable from chance |
-| herd:fresh_entry | 4h | 318 | 37 | 49% | +0.04% | 0.188 | 0.226 | not distinguishable from chance |
+| herd:fresh_entry | 4h | 335 | 37 | 50% | +0.03% | 0.188 | 0.226 | not distinguishable from chance |
 <!--/STATS-->
 
 The historical rows are Herd's older logged signals, imported after their outcomes existed. They are there to show that the grading works on real signals, not to prove anything. The blind calls are the ones that count, and they are still waiting for their horizons.

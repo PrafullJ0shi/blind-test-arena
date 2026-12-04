@@ -24,48 +24,48 @@
 <circle cx="702.2" cy="100" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
 <text x="920" y="104" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 27, independent 24</text>
 <text x="240" y="128" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >4h</text>
-<line x1="512.3" y1="124" x2="684.5" y2="124" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="592.0" cy="124" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="128" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 25, independent 16</text>
+<line x1="503.4" y1="124" x2="667.7" y2="124" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="577.8" cy="124" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="128" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 27, independent 17</text>
 <text x="240" y="152" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >24h</text>
-<line x1="555.4" y1="148" x2="743.9" y2="148" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="651.4" cy="148" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="152" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 21, independent 5</text>
+<line x1="576.7" y1="148" x2="757.0" y2="148" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="671.3" cy="148" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="152" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 23, independent 6</text>
 <text x="32" y="176" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1A18" text-anchor="start" >herd:fresh_entry</text>
 <text x="240" y="176" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >1h</text>
 <line x1="602.4" y1="172" x2="653.5" y2="172" stroke="#1B1A18" stroke-width="1.5"/>
 <circle cx="627.8" cy="172" r="4" fill="#1B1A18" stroke="#1B1A18" stroke-width="1.5"/>
 <text x="920" y="176" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 335, independent 96</text>
 <text x="240" y="200" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >4h</text>
-<line x1="610.8" y1="196" x2="663.2" y2="196" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="637.0" cy="196" r="4" fill="#1B1A18" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="200" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 318, independent 37</text>
+<line x1="612.3" y1="196" x2="663.4" y2="196" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="637.9" cy="196" r="4" fill="#1B1A18" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="200" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 335, independent 37</text>
 <text x="240" y="224" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >24h</text>
-<line x1="647.9" y1="220" x2="709.0" y2="220" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="679.1" cy="220" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="224" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 227, independent 8</text>
+<line x1="644.7" y1="220" x2="702.9" y2="220" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="674.3" cy="220" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="224" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 252, independent 8</text>
 <text x="32" y="248" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1A18" text-anchor="start" >herd:live_call</text>
 <text x="240" y="248" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >1h</text>
 <line x1="492.8" y1="244" x2="726.6" y2="244" stroke="#1B1A18" stroke-width="1.5"/>
 <circle cx="600.0" cy="244" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
 <text x="920" y="248" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 12, independent 12</text>
 <text x="240" y="272" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >4h</text>
-<line x1="534.4" y1="268" x2="777.9" y2="268" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="661.8" cy="268" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="272" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 11, independent 11</text>
+<line x1="521.8" y1="268" x2="758.2" y2="268" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="640.0" cy="268" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="272" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 12, independent 12</text>
 <text x="240" y="296" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >24h</text>
-<line x1="596.5" y1="292" x2="845.7" y2="292" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="760.0" cy="292" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="296" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 8, independent 4</text>
+<line x1="570.0" y1="292" x2="822.1" y2="292" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="720.0" cy="292" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="296" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 9, independent 5</text>
 <text x="32" y="320" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#1B1A18" text-anchor="start" >herd:persistent_lean</text>
 <text x="240" y="320" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >1h</text>
 <line x1="465.7" y1="316" x2="733.2" y2="316" stroke="#1B1A18" stroke-width="1.5"/>
 <circle cx="580.0" cy="316" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
 <text x="920" y="320" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 8, independent 8</text>
 <text x="240" y="344" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >4h</text>
-<line x1="475.9" y1="340" x2="759.8" y2="340" stroke="#1B1A18" stroke-width="1.5"/>
-<circle cx="605.7" cy="340" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
-<text x="920" y="344" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 7, independent 5</text>
+<line x1="465.7" y1="340" x2="733.2" y2="340" stroke="#1B1A18" stroke-width="1.5"/>
+<circle cx="580.0" cy="340" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
+<text x="920" y="344" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="400" fill="#5D5A53" text-anchor="start" >n 8, independent 6</text>
 <text x="240" y="368" font-family="'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="400" fill="#5D5A53" text-anchor="start" >24h</text>
 <line x1="490.1" y1="364" x2="789.9" y2="364" stroke="#1B1A18" stroke-width="1.5"/>
 <circle cx="640.0" cy="364" r="4" fill="#F6F2EA" stroke="#1B1A18" stroke-width="1.5"/>
